@@ -10,7 +10,7 @@ function About() {
 
       <Navbar />
 
-      <div className="w-11/12 mx-auto">
+      <div className="container mx-auto px-6 py-6">
 
         <AbtHero />
 
