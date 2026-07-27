@@ -1,27 +1,21 @@
 import { Link } from "react-router-dom";
 import data from "../data/data";
+import profile from "../assets/profile.jpeg";
 
 function Home() {
   return (
     <div className="min-h-screen bg-blue-100 flex items-center justify-center">
       <div className="bg-white p-8 rounded-xl shadow-lg text-center w-[400px]">
+        <h1 className="text-3xl font-bold mb-3">Welcome</h1>
 
-        <h1 className="text-3xl font-bold mb-3">
-          Welcome
-        </h1>
+        <h2 className="text-xl font-semibold">Hi, I am {data.name}</h2>
 
-        <h2 className="text-xl font-semibold">
-          Hi, I am {data.name}
-        </h2>
-
-        <p className="mt-4 text-gray-600">
-          {data.shortBio}
-        </p>
+        <p className="mt-4 text-gray-600">{data.shortBio}</p>
 
         <img
-          src="https://i.pravatar.cc/250"
-          alt="profile"
-          className="w-40 h-40 rounded-full mx-auto mt-5"
+          src={profile}
+          alt="Profile"
+          className="w-40 h-40 rounded-full mx-auto mt-5 object-cover"
         />
 
         <Link to="/about">
@@ -29,7 +23,6 @@ function Home() {
             Know More
           </button>
         </Link>
-
       </div>
     </div>
   );
